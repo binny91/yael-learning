@@ -1,0 +1,1 @@
+{"name": "יעל", "short_name": "יעל", "start_url": "./", "display": "standalone", "dir": "rtl", "lang": "he", "background_color": "#fff3e6", "theme_color": "#ff8a5c", "orientation": "any", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}
